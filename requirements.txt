@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+sqlalchemy
+mysqlclient
+pydantic
+groq
+python-dotenv
+pydub
+authlib
+python-jose
+bcrypt

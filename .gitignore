@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# FFmpeg binaries (REMOVE)
+ffmpeg-*/
+
+# Storage audio (REMOVE)
+storage/
+*.mp3
+*.wav
+*.m4a
+
+# OS/System
+.DS_Store
