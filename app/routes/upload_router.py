@@ -89,7 +89,29 @@ async def summarize_text(payload: dict = Body(...)):
         response = client.chat.completions.create(
             model="llama-3.1-8b-instant",
             messages=[
-                {"role": "system", "content": "Summarize this text clearly, concisely, and professionally."},
+                {
+    "role": "system",
+    "content": """
+Summarize the text ONLY in clean bullet points.
+
+STRICT RULES:
+- NO bold text
+- NO **asterisks** anywhere
+- NO Markdown formatting
+- Only plain text bullets
+- Bullet symbol: •
+- Put one bullet per line with a blank line after each
+
+Example:
+
+• Confidence – nothing is impossible for me
+
+• Focus – ability to regain control
+
+• Quick Learning – adapt rapidly
+"""
+},
+
                 {"role": "user", "content": text}
             ],
         )
